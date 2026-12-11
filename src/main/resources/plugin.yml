@@ -1,0 +1,16 @@
+name: BrawlCaptcha
+version: 1.0.0
+main: su.brawllife.captcha.BrawlCaptcha
+api-version: '1.21'
+author: frozitov
+website: https://brawllife.su
+commands:
+  brawlcaptcha:
+    description: Управление капчей BrawlLife
+    aliases: [bc]
+    permission: brawlcaptcha.admin
+permissions:
+  brawlcaptcha.admin:
+    default: op
+  brawlcaptcha.bypass:
+    default: false

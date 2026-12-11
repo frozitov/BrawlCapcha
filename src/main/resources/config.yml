@@ -1,0 +1,238 @@
+# Кастомная капча BrawlLife (Paper 1.21.4)
+# Положи свои PNG-картинки размером 128x128 px в папку plugins/BrawlCaptcha/images/
+# Имя файла (без .png) должно совпадать с полем 'file' ниже.
+
+prefix: "&#ff95f4BʀᴀᴡʟLɪꜰᴇ &7» &f"
+
+settings:
+  # Максимальное время на прохождение капчи в секундах
+  timeout-seconds: 30
+  # Количество попыток до кика
+  max-attempts: 2
+  # Сколько картинок показывать игроку (от 2 до 5, по умолчанию 4)
+  choices-count: 4
+  # Дистанция спавна виртуальных рамок перед игроком (в блоках)
+  wall-distance: 3.0
+  # Высота спавна рамок относительно глаз игрока
+  wall-height-offset: 0.3
+  # Пускать без капчи игроков с правом brawlcaptcha.bypass
+  allow-bypass-permission: false
+
+messages:
+  prompt-chat: "{PRFX}Пройдите проверку! Найдите и кликните ЛКМ/ПКМ по картинке: &#ff95f4&l{BRAWLER} &7(или напишите номер &e1-{MAX} &7в чат)"
+  prompt-title: "&#ff95f4&lBʀᴀᴡʟLɪꜰᴇ"
+  prompt-subtitle: "&fВыбери: &#ff95f4&l{BRAWLER}"
+  wrong-attempt: "{PRFX}&cНеверно! &fОсталось попыток: &e{ATTEMPTS}&f. Найдите: &#ff95f4&l{BRAWLER}"
+  success: "{PRFX}&aПроверка пройдена! &fДобро пожаловать на &eBrawlLife&f!"
+  kick-failed: "&#ff95f4BʀᴀᴡʟLɪꜰᴇ\n&cВы не прошли проверку капчи!\n&fПожалуйста, перезайдите на сервер."
+  kick-timeout: "&#ff95f4BʀᴀᴡʟLɪꜰᴇ\n&cВремя на прохождение капчи вышло!\n&fПожалуйста, перезайдите на сервер."
+  reload: "{PRFX}&aКонфигурация и картинки успешно перезагружены! &7(Загружено бойцов: &e{COUNT}&7)"
+  no-perm: "{PRFX}&cУ вас нет прав на эту команду."
+
+# Список всех доступных бравлеров (можно добавлять сколько угодно)
+# Если картинки для бойца нет в папке images/, плагин автоматически нарисует стильную карточку с его именем!
+brawlers:
+  shelly:
+    name: "Шелли"
+    file: "shelly.png"
+    color: "#A855F7"
+  el_primo:
+    name: "Эль Примо"
+    file: "el_primo.png"
+    color: "#22C55E"
+  bull:
+    name: "Булл"
+    file: "bull.png"
+    color: "#3B82F6"
+  leon:
+    name: "Леон"
+    file: "leon.png"
+    color: "#10B981"
+  spike:
+    name: "Спайк"
+    file: "spike.png"
+    color: "#84CC16"
+  crow:
+    name: "Ворон"
+    file: "crow.png"
+    color: "#6366F1"
+  colt:
+    name: "Кольт"
+    file: "colt.png"
+    color: "#EF4444"
+  chester:
+    name: "Честер"
+    file: "chester.png"
+    color: "#F59E0B"
+  dynamike:
+    name: "Динамайк"
+    file: "dynamike.png"
+    color: "#F97316"
+  mortis:
+    name: "Мортис"
+    file: "mortis.png"
+    color: "#EC4899"
+  edgar:
+    name: "Эдгар"
+    file: "edgar.png"
+    color: "#8B5CF6"
+  fang:
+    name: "Фэнг"
+    file: "fang.png"
+    color: "#EAB308"
+  piper:
+    name: "Пайпер"
+    file: "piper.png"
+    color: "#38BDF8"
+  frank:
+    name: "Фрэнк"
+    file: "frank.png"
+    color: "#64748B"
+  rico:
+    name: "Рико"
+    file: "rico.png"
+    color: "#06B6D4"
+  poco:
+    name: "Поко"
+    file: "poco.png"
+    color: "#FACC15"
+  nita:
+    name: "Нита"
+    file: "nita.png"
+    color: "#D97706"
+  jessie:
+    name: "Джесси"
+    file: "jessie.png"
+    color: "#F43F5E"
+  brock:
+    name: "Брок"
+    file: "brock.png"
+    color: "#2563EB"
+  bo:
+    name: "Бо"
+    file: "bo.png"
+    color: "#EA580C"
+  tick:
+    name: "Тик"
+    file: "tick.png"
+    color: "#94A3B8"
+  emz:
+    name: "Эмз"
+    file: "emz.png"
+    color: "#C084FC"
+  stu:
+    name: "Сту"
+    file: "stu.png"
+    color: "#FB7185"
+  bibi:
+    name: "Биби"
+    file: "bibi.png"
+    color: "#A855F7"
+  bea:
+    name: "Беа"
+    file: "bea.png"
+    color: "#FBBF24"
+  nani:
+    name: "Нани"
+    file: "nani.png"
+    color: "#60A5FA"
+  griff:
+    name: "Грифф"
+    file: "griff.png"
+    color: "#34D399"
+  grom:
+    name: "Гром"
+    file: "grom.png"
+    color: "#F87171"
+  bonnie:
+    name: "Бонни"
+    file: "bonnie.png"
+    color: "#FB923C"
+  gus:
+    name: "Гас"
+    file: "gus.png"
+    color: "#93C5FD"
+  tara:
+    name: "Тара"
+    file: "tara.png"
+    color: "#E879F9"
+  gene:
+    name: "Джин"
+    file: "gene.png"
+    color: "#A78BFA"
+  max:
+    name: "Макс"
+    file: "max.png"
+    color: "#FACC15"
+  mr_p:
+    name: "Мистер П."
+    file: "mr_p.png"
+    color: "#38BDF8"
+  sprout:
+    name: "Спраут"
+    file: "sprout.png"
+    color: "#4ADE80"
+  byron:
+    name: "Байрон"
+    file: "byron.png"
+    color: "#F472B6"
+  squeak:
+    name: "Скуик"
+    file: "squeak.png"
+    color: "#22D3EE"
+  sandy:
+    name: "Сэнди"
+    file: "sandy.png"
+    color: "#C084FC"
+  amber:
+    name: "Амбер"
+    file: "amber.png"
+    color: "#FB923C"
+  meg:
+    name: "Мэг"
+    file: "meg.png"
+    color: "#F87171"
+  surge:
+    name: "Вольт"
+    file: "surge.png"
+    color: "#EF4444"
+  colette:
+    name: "Колетт"
+    file: "colette.png"
+    color: "#F472B6"
+  lou:
+    name: "Лу"
+    file: "lou.png"
+    color: "#7DD3FC"
+  ruffs:
+    name: "Гавс"
+    file: "ruffs.png"
+    color: "#FCD34D"
+  belle:
+    name: "Белль"
+    file: "belle.png"
+    color: "#FBBF24"
+  buzz:
+    name: "Базз"
+    file: "buzz.png"
+    color: "#2DD4BF"
+  ash:
+    name: "Эш"
+    file: "ash.png"
+    color: "#9CA3AF"
+  lola:
+    name: "Лола"
+    file: "lola.png"
+    color: "#E879F9"
+  fang_alt:
+    name: "Корделиус"
+    file: "cordelius.png"
+    color: "#A855F7"
+  kit:
+    name: "Кит"
+    file: "kit.png"
+    color: "#FDE047"
+  kenji:
+    name: "Кэндзи"
+    file: "kenji.png"
+    color: "#38BDF8"
